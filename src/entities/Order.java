@@ -77,7 +77,7 @@ public class Order {
         sb.append(client + "\n");
         sb.append("Order items:\n");
         for (Orderitem item : items) {
-            sb.append(item.getProduct().getName() + ", " + item.getPrice() + ", Quantity: " + item.getQuantity() + ", " + item.subTotal() + "\n");
+            sb.append(item + "\n");
         }
         sb.append("Total price: $" + total());
         return sb.toString();
